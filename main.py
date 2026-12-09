@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """The Funniest Lazy One-Liner.
 
-The entry (121 characters, inside the sealed gate of 1-200):
+The entry (121 characters, 79 under the 200 cap, inside the sealed
+gate of 1-200):
 
   I paid $12 for delivery so I wouldn't walk 400 steps to the
   kitchen, then tipped $8 for the driver to open my front door.
